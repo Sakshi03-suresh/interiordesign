@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ElegantSpaces | Interior Design</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+}
+
+/* Header */
+header {
+  padding: 70px;
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+}
+
+header h1 {
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+/* Top navigation bar */
+.navbar {
+  display: flex;
+  background-color: #111;
+}
+
+/* Navigation bar links */
+.navbar a {
+  color: white;
+  padding: 16px 22px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* gap between images */
+.image-row {
+  display: flex;
+  gap: 60px;
+}
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #d4af37;
+  color: black;
+}
+
+/* Column container */
+.container {  
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+
+/* Sidebar */
+.side {
+  flex: 30%;
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Main column */
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+  margin-left: 20px;
+  border-radius: 8px;
+}
+
+/* Image placeholder */
+.fakeimg {
+  background-color: #ccc;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #555;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 700px) {
+  .container, .navbar {
+    flex-direction: column;
+  }
+  .main {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <h1>ElegantSpaces</h1>
+  <p>Luxury Interior Design for Homes & Offices</p>
+</header>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+  <a href="#">Home</a>
+  <a href="#">Services</a>
+  <a href="#">Explore more</a>
+  <a href="#">Contact</a>
+</div>
+
+<!-- Content -->
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="side">
+    <h2>About Us</h2>
+    <img src="aboutus2.jpeg"
+     style="width:100%; height: 500px; object-fit:contain; border-radius:6px;">
+
+    <p>
+      ElegantSpaces is a premium interior design studio specializing in
+      modern, minimal, and luxury interiors. We transform spaces into
+      elegant living experiences.
+    </p>
+
+    <h3>Our Services</h3>
+    <ul>
+      <li>Residential Interior Design</li>
+      <li>Commercial & Office Design</li>
+      <li>3D Visualization</li>
+      <li>Turnkey Projects</li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <h2>Modern Living Room Design</h2>
+    <h5>Luxury Apartment Project, 2026</h5>
+    <h2>Modern Living Room Designs</h2>
+
+<div class="image-row">
+  <a href="livingroom.webp" target="_blank">
+    <img src="livingroom.webp" width="300" height="150" alt="Living Room 1">
+  </a>
+
+  <a href="livingroom2.webp" target="_blank">
+    <img src="livingroom2.webp" width="300" height="150" alt="Living Room 2">
+  </a>
+
+  <a href="livingroom3.jpg" target="_blank">
+    <img src="livingroom3.jpg" width="300" height="150" alt="Living Room 3">
+  </a>
+</div>
+
+
+     <p>
+      This project focuses on neutral tones, soft lighting, and custom
+      furniture to create a warm and sophisticated living space.
+    </p>
+
+    <br>
+
+    <h2>Contemporary Bedroom Design</h2>
+    <h5>Private Villa Project, 2026</h5>
+<div class="image-row">
+  <a href="bedroom1.webp" target="_blank">
+    <img src="bedroom1.webp" width="300" height="150" alt="Bedroom 1">
+  </a>
+
+  <a href="bedroom2.jpeg" target="_blank">
+    <img src="bedroom2.jpeg" width="300" height="150" alt="Bedroom 2">
+  </a>
+
+  <a href="bedroom3.jpg" target="_blank">
+    <img src="bedroom3.jpg" width="300" height="150" alt="Bedroom 3">
+  </a>
+</div>
+    
+    <p>
+      Designed with comfort and elegance in mind, the bedroom features
+      layered lighting, textured walls, and calming color palettes.
+    </p>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <h3>ElegantSpaces Interior Design</h3>
+<p>
+    📧 <a href="mailto:sakshigadadan@gmail.com">info@example.com</a><br>
+    📞 <a href="tel:+911234567890">+91 12345 67890</a>
+  </p>  
+</footer>
+
+</body>
+</html>
